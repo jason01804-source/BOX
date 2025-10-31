@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoExchange - Convertisseur de Devises</title>
+    <meta name="description" content="Plateforme de conversion et transactions entre crypto-monnaies et devises physiques">
+    <meta name="keywords" content="bitcoin, crypto, conversion, devises, mobile money, orange money, mtn">
+    <meta property="og:title" content="CryptoExchange - Convertisseur de Devises">
+    <meta property="og:description" content="Plateforme de conversion et transactions entre crypto-monnaies et devises physiques">
+    <meta name="twitter:title" content="CryptoExchange - Convertisseur de Devises">
+    <meta name="twitter:description" content="Plateforme de conversion et transactions entre crypto-monnaies et devises physiques">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #f59e0b;
+            --secondary-color: #10b981;
+            --accent-color: #d97706;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Converter.js"></script>
+    <script type="text/babel" src="components/TransactionForm.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
